@@ -18,3 +18,6 @@ For thrust plate:
 Make sure you removed the old version of the mod and installed [the latest one](https://github.com/e-dog/ProceduralFairings/releases/latest).
 
 If you have other mods that use KSPAPIExtensions.dll, you might need to update them too. The most common one is Procedural Parts, but there are others. Just updating KSPAPIExtensions.dll won't work, you need to update the mod which uses it.
+
+### I update the mod, and side fairings now rotate when ejected, colliding into the rocket etc.
+You can right-click the side fairing and change its ejection torque. Set it to zero to remove all rotation.
