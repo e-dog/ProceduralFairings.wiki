@@ -1,5 +1,5 @@
 Welcome to the ProceduralFairings wiki!
 
-[KSP Forum Thread](http://forum.kerbalspaceprogram.com/threads/39512)
+[Frequently Asked Questions](FAQ)
 
-[FAQ](FAQ)
+[KSP Forum Thread](http://forum.kerbalspaceprogram.com/threads/39512)
