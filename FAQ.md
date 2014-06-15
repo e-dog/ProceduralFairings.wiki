@@ -15,6 +15,6 @@ For thrust plate:
 * **Precision engineering:** 0.5m min.
 
 ### I right-click the fairing base but there's no option to resize it! What's wrong?
-Make sure you removed the old (pre 3.00) version of the mod and installed [the latest one](https://github.com/e-dog/ProceduralFairings/releases/latest).
+Make sure you removed the old version of the mod and installed [the latest one](https://github.com/e-dog/ProceduralFairings/releases/latest).
 
 If you have other mods that use KSPAPIExtensions.dll, you might need to update them too. The most common one is Procedural Parts, but there are others. Just updating KSPAPIExtensions.dll won't work, you need to update the mod with it.
