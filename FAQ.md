@@ -21,3 +21,6 @@ If you have other mods that use KSPAPIExtensions.dll, you might need to update t
 
 ### I update the mod, and side fairings now rotate when ejected, colliding into the rocket etc.
 You can right-click the side fairing and change its ejection torque. Set it to zero to remove all rotation.
+
+### I have auto-struts enabled, but my payload still wobbles.
+Auto-struts only connect fairings together, they have nothing to do with payload. Use regular struts to fix the payload in place.
