@@ -14,12 +14,15 @@ For thrust plate:
 * **Experimental rocketry:** 10m max.
 * **Precision engineering:** 0.5m min.
 
+### The fairings don't appear in staging and can't be decoupled!
+You're using the wrong side fairings. The decoupling ones are in Aerodynamics tab, the non-decoupling shrouds are in Structural.
+
 ### I right-click the fairing base but there's no option to resize it! What's wrong?
 Make sure you removed the old version of the mod and installed [the latest one](https://github.com/e-dog/ProceduralFairings/releases/latest).
 
 If you have other mods that use KSPAPIExtensions.dll, you might need to update them too. The most common one is Procedural Parts, but there are others. Just updating KSPAPIExtensions.dll won't work, you need to update the mod which uses it.
 
-### I update the mod, and side fairings now rotate when ejected, colliding into the rocket etc.
+### I updated the mod, and side fairings now rotate when ejected, colliding into the rocket etc.
 You can right-click the side fairing and change its ejection torque. Set it to zero to remove all rotation.
 
 ### I have auto-struts enabled, but my payload still wobbles.
